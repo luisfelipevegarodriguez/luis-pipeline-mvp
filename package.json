@@ -1,0 +1,10 @@
+{
+  "name": "luis-pipeline-mvp",
+  "version": "1.0.0",
+  "description": "Value Extraction Pipeline MVP",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {}
+}
